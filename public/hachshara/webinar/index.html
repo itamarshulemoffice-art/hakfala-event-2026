@@ -63,7 +63,7 @@ footer{padding:28px 0;color:#8d887c;font-size:13.5px;text-align:center}
 <div><span class="tag">וובינר חינם · 90 דקות</span>
 <h1 id="mh">איך מכפילים את העסק<br><b>בעידן ה-AI?</b></h1>
 <p class="lead" id="ml">6 מנגנוני ההכפלה, ומה ש-AI לא יעשה בשבילכם. 90 דקות בזום עם איתמר שולם: בעל העסק, פיננסים, מוצר והצעה, שיווק ומכירות, סוכני AI ומערכת ביצוע.</p>
-<ul class="facts"><li>יום שני, 30.11<span>תאריך</span></li><li>20:30<span>שעה</span></li><li>בזום<span>מכל מקום</span></li><li>חינם<span>מספר המקומות בזום מוגבל</span></li></ul>
+<ul class="facts"><li>יום רביעי, 2.12<span>תאריך</span></li><li>20:30<span>שעה</span></li><li>בזום<span>מכל מקום</span></li><li>חינם<span>מספר המקומות בזום מוגבל</span></li></ul>
 <a class="btn" href="#form">שמרו לי מקום &#8592;</a></div>
 <div class="photo"><img src="../hachshara-itamar.webp" alt="איתמר שולם"><p><b>איתמר שולם</b>מייסד הכפלה עסקית · 13 שנים במכירות</p></div>
 </section>
@@ -74,14 +74,14 @@ footer{padding:28px 0;color:#8d887c;font-size:13.5px;text-align:center}
 <div class="card"><b>3</b><h3>מפת ההכפלה במתנה</h3><p>למי שנשאר עד הסוף: איפה העסק שלכם תקוע, ואיזה מנגנון להפעיל קודם.</p></div>
 </div></div></section>
 <section class="band" style="background:#0b0c0c;color:#f4efe2" id="form"><div class="wrap split">
-<div class="lines"><p>מי שמגיע, יודע.</p><p>מי שלא...<br>שומע מאחרים.</p><p>90 דקות.<br>יום שני, 30.11, 20:30.<br>בזום.</p><div class="me"><img src="../hachshara-itamar.webp" alt=""><div><b>איתמר שולם</b><br><span style="color:#a9a397">נתראה בזום</span></div></div></div>
+<div class="lines"><p>מי שמגיע, יודע.</p><p>מי שלא...<br>שומע מאחרים.</p><p>90 דקות.<br>יום רביעי, 2.12, 20:30.<br>בזום.</p><div class="me"><img src="../hachshara-itamar.webp" alt=""><div><b>איתמר שולם</b><br><span style="color:#a9a397">נתראה בזום</span></div></div></div>
 <div class="form"><h2>שמרו לי מקום בזום</h2><p class="s">הקישור לזום יישלח אליכם במייל ובוואטסאפ.</p>
 <form id="lead" novalidate><label class="f">שם מלא<input name="name" autocomplete="name" required></label>
 <label class="f">טלפון<input name="phone" type="tel" autocomplete="tel" inputmode="tel" required></label>
 <label class="f">מייל<input name="email" type="email" autocomplete="email" required></label>
 <label class="c"><input type="checkbox" name="consent">אני מאשר/ת לקבל מהכפלה עסקית עדכונים, תוכן והצעות במייל ובוואטסאפ, כולל הניוזלטר. אפשר להסיר בכל רגע.</label>
 <button class="btn" type="submit">אני נרשם &#8592;</button><div class="err" id="err" role="alert"></div></form>
-<div class="ok" id="ok" role="status"><b style="font-size:20px">נרשמתם. נתראה ביום שני, 30.11, ב-20:30.</b><p style="margin:8px 0 0">הקישור לזום יגיע אליכם במייל ובוואטסאפ לפני המפגש. כדי לא לפספס, שמרו את המספר 053-3315315.</p><p style="margin:12px 0 0"><a class="btn" id="wa" style="display:none;font-size:16px" href="#">שליחת הפרטים בוואטסאפ</a></p></div>
+<div class="ok" id="ok" role="status"><b style="font-size:20px">נרשמתם. נתראה ביום רביעי, 2.12, ב-20:30.</b><p style="margin:8px 0 0">הקישור לזום יגיע אליכם במייל ובוואטסאפ לפני המפגש. כדי לא לפספס, שמרו את המספר 053-3315315.</p><p style="margin:12px 0 0"><a class="btn" id="wa" style="display:none;font-size:16px" href="#">שליחת הפרטים בוואטסאפ</a></p></div>
 </div></div></section>
 <footer>הכפלה עסקית · איתמר שולם · ריש לקיש 4, בית שמש · 053-3315315</footer>
 <script>
@@ -103,7 +103,7 @@ f.addEventListener('submit',async e=>{e.preventDefault();er.textContent='';
  const d=Object.fromEntries(new FormData(f));
  if(!d.name||!d.phone||!d.email){er.textContent='צריך שם, טלפון ומייל';return}
  if(!f.consent.checked){er.textContent='צריך לאשר קבלת עדכונים';return}
- const note='הרשמה לוובינר 30.11'+(window.MSG?' · מסר '+window.MSG:'');let sent=false;
+ const note='הרשמה לוובינר 2.12'+(window.MSG?' · מסר '+window.MSG:'');let sent=false;
  if(CONFIG.crmKey){try{await fetch(CONFIG.endpoint+'?k='+encodeURIComponent(CONFIG.crmKey)+'&src='+encodeURIComponent(CONFIG.src),{method:'POST',mode:'no-cors',headers:{'Content-Type':'application/x-www-form-urlencoded;charset=UTF-8'},body:(()=>{const q=new URLSearchParams({name:d.name,phone:d.phone,email:d.email,note,consent:'1'});new URLSearchParams(location.search).forEach((v,k)=>{if(/^utm_/.test(k))q.set(k,v)});return q.toString()})()});sent=true}catch(x){}}
  f.style.display='none';ok.style.display='block';
  if(!sent){const t=encodeURIComponent(note+'\nשם: '+d.name+'\nטלפון: '+d.phone+'\nמייל: '+d.email);document.getElementById('wa').href='https://wa.me/'+CONFIG.wa+'?text='+t;document.getElementById('wa').style.display='inline-flex'}
