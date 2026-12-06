@@ -11,9 +11,8 @@ var h=''+
 '<header class="nav-wrap"><nav class="nav"><a class="logo logo--has-img" href="#"><img class="logo__img" src="'+LOGO+'" alt="הכפלה עסקית, איתמר שולם"><span class="logo__text"><span>הכפלה עסקית</span><small>איתמר שולם</small></span></a>'+
 '<div class="nav__actions"><a class="btn btn--gold btn--sm" href="#join"><span>כנסו לקבלת המתנה</span></a></div></nav></header>'+
 '<main>'+
-'<section class="hero cut-b"><img class="hero__bg" src="'+BG+'" alt=""><div class="hero__shade"></div><div class="hero__deco"><span class="glow glow--1"></span><span class="glow glow--2"></span><span class="hero__outline">300</span></div>'+
+'<section class="hero cut-b"><img class="hero__bg" src="'+BG+'" alt=""><div class="hero__shade"></div><div class="hero__deco"><span class="glow glow--1"></span><span class="glow glow--2"></span></div>'+
 '<div class="wrap hero__inner"><div class="hero__text">'+
-'<span class="pill-tag"><i></i><span>מתנה לנרשמים לניוזלטר · שווי 300 ₪</span></span>'+
 '<h1 class="hero__title"><span>קורס מכירות אקסטרים </span><em>במתנה</em><span>.</span></h1>'+
 '<p class="hero__sub">הקורס המלא שלי על מכירות. איך סוגרים עסקאות בביטחון, בלי לחץ, בלי להתחנן ובלי להוריד מחיר.</p>'+
 '<p class="hero__hook"><span>שווי 300 ₪.</span> <strong>אצלך, חינם.</strong></p>'+
