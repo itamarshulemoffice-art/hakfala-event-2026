@@ -13,22 +13,22 @@ var h=''+
 '<main>'+
 '<section class="hero cut-b"><img class="hero__bg" src="'+BG+'" alt=""><div class="hero__shade"></div><div class="hero__deco"><span class="glow glow--1"></span><span class="glow glow--2"></span></div>'+
 '<div class="wrap hero__inner"><div class="hero__text">'+
-'<h1 class="hero__title"><span>קורס מכירות אקסטרים </span><em>במתנה</em><span>.</span></h1>'+
-'<p class="hero__sub">הקורס המלא שלי על מכירות. איך סוגרים עסקאות בביטחון, בלי לחץ, בלי להתחנן ובלי להוריד מחיר.</p>'+
-'<p class="hero__hook"><span>שווי 300 ₪.</span> <strong>אצלך, חינם.</strong></p>'+
+'<h1 class="hero__title"><span>סדנת מכירות אקסטרים </span><em>במתנה</em><span>.</span></h1>'+
+'<p class="hero__sub">סדנת המכירות המוקלטת שלי. איך סוגרים עסקאות בביטחון, בלי לחץ, בלי להתחנן ובלי להוריד מחיר.</p>'+
+'<p class="hero__hook"><strong>במתנה, לנרשמים לניוזלטר.</strong></p>'+
 '<div class="hero__actions"><a class="btn btn--gold btn--lg" href="#join"><span>כנסו לקבלת המתנה</span></a></div>'+
 '<ul class="hero__ticks"><li>הגישה נשלחת למייל</li><li>מייל אחד בשבוע</li><li>הסרה בלחיצה</li></ul>'+
 '</div></div></section>'+
 '<section class="day why cut-t cut-b"><span class="glow glow--3"></span><div class="wrap">'+
-'<div class="head head--light head--center"><span class="eyebrow"><span class="eyebrow__num">01</span><span>מה הקורס עושה לך</span></span>'+
-'<h2 class="title"><span>למה הקורס הזה </span><em>ישנה לך את החיים.</em></h2>'+
-'<p class="head__sub">רוב בעלי העסקים יודעים מה הם מוכרים. מעטים יודעים לסגור. הקורס הזה הוא ההבדל.</p></div>'+
+'<div class="head head--light head--center"><span class="eyebrow"><span class="eyebrow__num">01</span><span>מה הסדנה עושה לך</span></span>'+
+'<h2 class="title"><span>למה הסדנה הזו </span><em>תשנה לך את החיים.</em></h2>'+
+'<p class="head__sub">רוב בעלי העסקים יודעים מה הם מוכרים. מעטים יודעים לסגור. הסדנה הזו היא ההבדל.</p></div>'+
 '<ol class="blocks">'+blocks+'</ol></div></section>'+
-'<section class="cta" id="join"><span class="cta__outline">0 ₪</span><div class="wrap cta__grid"><div>'+
+'<section class="cta" id="join"><div class="wrap cta__grid"><div>'+
 '<span class="eyebrow"><span class="eyebrow__num">02</span><span>מקבלים את המתנה</span></span>'+
-'<h2 class="cta__title"><span>הקורס מחכה לך. </span><em>במתנה.</em></h2>'+
-'<p class="cta__sub">ממלאים שם, מייל וטלפון ומאשרים קבלת ניוזלטר. הגישה לקורס מכירות אקסטרים נשלחת אליך למייל.</p></div>'+
-'<div class="nl-formcard"><h3>קורס מכירות אקסטרים במתנה</h3><div class="nl-price"><s>300 ₪</s><b>0 ₪</b></div><p class="nl-small">כנסו לקבלת המתנה</p><div id="nl-slot"></div></div>'+
+'<h2 class="cta__title"><span>הסדנה מחכה לך. </span><em>במתנה.</em></h2>'+
+'<p class="cta__sub">ממלאים שם, מייל וטלפון ומאשרים קבלת ניוזלטר. הגישה לסדנת מכירות אקסטרים נשלחת אליך למייל.</p></div>'+
+'<div class="nl-formcard"><h3>סדנת מכירות אקסטרים במתנה</h3><p class="nl-small">כנסו לקבלת המתנה</p><div id="nl-slot"></div></div>'+
 '</div></section></main>'+
 '<a class="btn btn--gold btn--lg nl-sticky" href="#join"><span>🎁 כנסו לקבלת המתנה</span></a>';
 function go(){var app=document.getElementById('nl-app');if(!app||app.getAttribute('data-done'))return;app.setAttribute('data-done','1');app.className='nl';app.innerHTML=h;
