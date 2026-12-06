@@ -1,5 +1,5 @@
 (function(){
-['https://itamarshulem.co.il/seminar/style.css','https://cdn.jsdelivr.net/gh/itamarshulemoffice-art/hakfala-event-2026@c1e576c0d0197e26280dbc40ebbca82302530884/public/gift/nl.css'].forEach(function(u){if(document.querySelector('link[href="'+u+'"]'))return;var l=document.createElement('link');l.rel='stylesheet';l.href=u;document.head.appendChild(l)});
+['https://itamarshulem.co.il/seminar/style.css','https://cdn.jsdelivr.net/gh/itamarshulemoffice-art/hakfala-event-2026@dd742d2a2c3281e69f5450c4d49865c0358a3eed/public/gift/nl.css'].forEach(function(u){if(document.querySelector('link[href="'+u+'"]'))return;var l=document.createElement('link');l.rel='stylesheet';l.href=u;document.head.appendChild(l)});
 var LOGO='https://itamarshulem.co.il/seminar/assets/logo-black.png';
 var BG='https://cdn.jsdelivr.net/gh/itamarshulemoffice-art/hakfala-event-2026@6d8217ec35188ac938fb0c7cad946aa62f19f836/public/gift/itamar-workshop.jpg';
 var why=[
