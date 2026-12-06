@@ -25,6 +25,6 @@
 #nl-slot .multyf{margin-top:14px!important;margin-bottom:6px!important}
 #nl-slot input,#nl-slot button,#nl-slot form{max-width:100%!important;box-sizing:border-box}
 #nl-slot input{font-size:16px!important}
-#nl-slot button{font-size:17px!important;line-height:1.2!important;padding-inline:12px!important}
+#nl-slot button{width:100%!important;min-height:54px;font-size:17px!important;line-height:1.2!important;padding-inline:12px!important}
 .nl .head__sub,.nl .cta__sub,.nl .hero__sub{font-size:17px;line-height:1.6}
 }
