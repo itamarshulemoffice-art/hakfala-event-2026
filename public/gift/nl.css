@@ -1,0 +1,15 @@
+/* Newsletter gift page (Rav Messer /gift). Loads after the seminar stylesheet and only adds what the gift page needs. */
+.nl .hero__title em,.nl .title em,.nl .cta__title em{font-style:normal}
+.nl .nav__links{display:none}
+.nl .why .blocks{max-width:900px;margin-inline:auto}
+.nl .cta__grid{align-items:start}
+.nl-formcard{background:#fff;color:#000;border-radius:28px;padding:30px 26px 22px;box-shadow:0 30px 70px rgba(0,0,0,.35);position:relative}
+.nl-formcard:before{content:'';position:absolute;inset:0 0 auto 0;height:8px;border-radius:28px 28px 0 0;background:var(--gold-grad)}
+.nl-formcard h3{font-family:var(--font-head);font-weight:900;font-size:28px;line-height:1.15;margin:6px 0 6px;text-align:center}
+.nl-formcard .nl-small{font-size:15px;color:var(--muted);text-align:center;margin:0 0 8px}
+.nl-formcard .nl-price{display:flex;justify-content:center;align-items:baseline;gap:12px;margin:4px 0 6px}
+.nl-formcard .nl-price s{color:var(--muted);font-size:20px}
+.nl-formcard .nl-price b{font-family:var(--font-num);font-size:44px;line-height:1;color:var(--gold-text)}
+#nl-form{margin-top:6px}
+.nl-sticky{display:none}
+@media(max-width:800px){.nl-sticky{display:flex;position:fixed;bottom:12px;left:12px;right:12px;z-index:60;justify-content:center}.nl footer{padding-bottom:80px}}
