@@ -45,6 +45,7 @@ var h=''+
 '<a class="btn btn--gold btn--lg nl-sticky" href="#join"><span>🎁 כנסו לקבלת המתנה</span></a>';
 function go(){var app=document.getElementById('nl-app');if(!app)return;app.setAttribute('data-done','1');var f=document.getElementById('nl-form');if(f&&f.parentNode)f.parentNode.removeChild(f);app.className='nl';app.innerHTML=h;
 var s=document.getElementById('nl-slot');if(f&&s){s.appendChild(f);f.style.display='block'}
-var n=0,t=setInterval(function(){var bs=document.querySelectorAll('#nl-slot button');for(var i=0;i<bs.length;i++){if(/הקורס/.test(bs[i].textContent))bs[i].textContent=bs[i].textContent.replace('הקורס','הסדנה')}if(++n>40)clearInterval(t)},250)}
+var n=0,t=setInterval(function(){var bs=document.querySelectorAll('#nl-slot button');for(var i=0;i<bs.length;i++){if(/הקורס/.test(bs[i].textContent))bs[i].textContent=bs[i].textContent.replace('הקורס','הסדנה')}if(++n>40)clearInterval(t)},250);
+var st=app.querySelector('.nl-sticky'),hero=app.querySelector('.hero'),join=document.getElementById('join');function sv(){if(!st)return;var vh=window.innerHeight,hb=hero?hero.getBoundingClientRect().bottom:0,jr=join?join.getBoundingClientRect():null;var hide=hb>vh*0.35||(jr&&jr.top<vh*0.85&&jr.bottom>0);st.classList.toggle('is-hidden',!!hide)}window.addEventListener('scroll',sv,{passive:true});window.addEventListener('resize',sv);sv()}
 if(document.readyState!='loading')go();else document.addEventListener('DOMContentLoaded',go);
 })();
