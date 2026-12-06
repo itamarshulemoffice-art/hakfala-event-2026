@@ -19,7 +19,7 @@ var h=''+
 '<main>'+
 '<section class="hero cut-b"><img class="hero__bg" src="'+BG+'" alt=""><div class="hero__shade"></div><div class="hero__deco"><span class="glow glow--1"></span><span class="glow glow--2"></span></div>'+
 '<div class="wrap hero__inner"><div class="hero__text">'+
-'<h1 class="hero__title"><span>סדנת מכירות אקסטרים </span><em>במתנה</em><span>.</span></h1>'+
+'<h1 class="hero__title"><span>סדנת מכירות אקסטרים </span><em>במתנה</em></h1>'+
 '<p class="hero__sub">סדנת המכירות המוקלטת שלי. איך סוגרים עסקאות בביטחון, בלי לחץ, בלי להתחנן ובלי להוריד מחיר.</p>'+
 '<p class="hero__hook"><strong>במתנה, לנרשמים לניוזלטר.</strong></p>'+
 '<div class="hero__actions"><a class="btn btn--gold btn--lg" href="#join"><span>כנסו לקבלת המתנה</span></a></div>'+
@@ -33,11 +33,12 @@ var h=''+
 '<section class="day why nl-drive cut-t cut-b"><div class="wrap">'+
 '<div class="head head--light head--center"><span class="eyebrow"><span class="eyebrow__num">02</span><span>ומה עוד מקבלים</span></span>'+
 '<h2 class="title"><span>ניוזלטר אחד ביום ראשון. </span><em>דרייב לכל השבוע.</em></h2>'+
-'<p class="head__sub">כל יום ראשון בבוקר מגיע אליך מייל קצר אחד שמכוון אותך לשבוע. לא עוד מידע, אלא דחיפה לפעולה.</p></div>'+
+'<p class="head__sub">כל יום ראשון בבוקר מגיע אליך מייל קצר אחד שמכוון אותך לשבוע. לא עוד מידע, אלא דחיפה לפעולה.</p>'+
+'<p class="head__sub">תחשוב על זה כמו זריקת אנרגיה לשבוע. ביום ראשון בבוקר, לפני שהשבוע בולע אותך, אתה מקבל תזכורת למה התחלת, מה המטרה ומה הצעד הבא. זה הדלק שמחזיק אותך בתנופה עד שישי.</p></div>'+
 '<ol class="blocks">'+dblocks+'</ol></div></section>'+
 '<section class="cta" id="join"><div class="wrap cta__grid"><div>'+
 '<span class="eyebrow"><span class="eyebrow__num">03</span><span>מקבלים את המתנה</span></span>'+
-'<h2 class="cta__title"><span>הסדנה מחכה לך. </span><em>במתנה.</em></h2>'+
+'<h2 class="cta__title"><span>הסדנה מחכה לך. </span><em>במתנה</em></h2>'+
 '<p class="cta__sub">ממלאים שם, מייל וטלפון ומאשרים קבלת ניוזלטר. הגישה לסדנת מכירות אקסטרים נשלחת אליך למייל.</p></div>'+
 '<div class="nl-formcard"><h3>סדנת מכירות אקסטרים במתנה</h3><p class="nl-small">כנסו לקבלת המתנה</p><div id="nl-slot"></div></div>'+
 '</div></section></main>'+
