@@ -42,8 +42,8 @@ var h=''+
 '<div class="nl-formcard"><h3>סדנת מכירות אקסטרים במתנה</h3><p class="nl-small">כנסו לקבלת המתנה</p><div id="nl-slot"></div></div>'+
 '</div></section></main>'+
 '<a class="btn btn--gold btn--lg nl-sticky" href="#join"><span>🎁 כנסו לקבלת המתנה</span></a>';
-function go(){var app=document.getElementById('nl-app');if(!app||app.getAttribute('data-done'))return;app.setAttribute('data-done','1');app.className='nl';app.innerHTML=h;
-var f=document.getElementById('nl-form');var s=document.getElementById('nl-slot');if(f&&s){s.appendChild(f);f.style.display='block'}
+function go(){var app=document.getElementById('nl-app');if(!app)return;app.setAttribute('data-done','1');var f=document.getElementById('nl-form');if(f&&f.parentNode)f.parentNode.removeChild(f);app.className='nl';app.innerHTML=h;
+var s=document.getElementById('nl-slot');if(f&&s){s.appendChild(f);f.style.display='block'}
 var n=0,t=setInterval(function(){var bs=document.querySelectorAll('#nl-slot button');for(var i=0;i<bs.length;i++){if(/הקורס/.test(bs[i].textContent))bs[i].textContent=bs[i].textContent.replace('הקורס','הסדנה')}if(++n>40)clearInterval(t)},250)}
 if(document.readyState!='loading')go();else document.addEventListener('DOMContentLoaded',go);
 })();
