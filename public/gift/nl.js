@@ -34,6 +34,6 @@ var h=''+
 '<a class="btn btn--gold btn--lg nl-sticky" href="#join"><span>🎁 כנסו לקבלת המתנה</span></a>';
 function go(){var app=document.getElementById('nl-app');if(!app||app.getAttribute('data-done'))return;app.setAttribute('data-done','1');app.className='nl';app.innerHTML=h;
 var f=document.getElementById('nl-form');var s=document.getElementById('nl-slot');if(f&&s){s.appendChild(f);f.style.display='block'}
-var n=0,t=setInterval(function(){var bt=document.querySelector('#nl-slot button[type=submit]');if(bt){bt.textContent='שלחו לי את הסדנה במתנה';clearInterval(t)}if(++n>40)clearInterval(t)},250)}
+var n=0,t=setInterval(function(){var bs=document.querySelectorAll('#nl-slot button');for(var i=0;i<bs.length;i++){if(/הקורס/.test(bs[i].textContent))bs[i].textContent=bs[i].textContent.replace('הקורס','הסדנה')}if(++n>40)clearInterval(t)},250)}
 if(document.readyState!='loading')go();else document.addEventListener('DOMContentLoaded',go);
 })();
