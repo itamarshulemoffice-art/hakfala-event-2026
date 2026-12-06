@@ -1,13 +1,18 @@
 (function(){
 ['https://itamarshulem.co.il/seminar/style.css','https://cdn.jsdelivr.net/gh/itamarshulemoffice-art/hakfala-event-2026@ff54b40f46ae1e34528139a2de3da506018e519a/public/gift/nl.css'].forEach(function(u){if(document.querySelector('link[href="'+u+'"]'))return;var l=document.createElement('link');l.rel='stylesheet';l.href=u;document.head.appendChild(l)});
 var LOGO='https://itamarshulem.co.il/seminar/assets/logo-black.png';
-var BG='https://d2ol7oe51mr4n9.cloudfront.net/user_3LdbfxdK26d8tZ1jsZGUCpx9qHD/16d06bc9-7bec-429d-97b9-277d810a65ae.jpg';
+var BG='https://cdn.jsdelivr.net/gh/itamarshulemoffice-art/hakfala-event-2026@6d8217ec35188ac938fb0c7cad946aa62f19f836/public/gift/itamar-workshop.jpg';
 var why=[
 ['סוגרים בביטחון','מפסיקים להתנצל על המחיר ומתחילים לסגור עסקאות מתוך ביטחון מלא.'],
 ['בלי להוריד מחיר','לומדים להציג ערך כך שהלקוח מבין למה זה שווה כל שקל.'],
 ['בלי לחץ ובלי להתחנן','שיחת מכירה שמרגישה כמו שיחה טובה, לא כמו מרדף אחרי לקוח.'],
 ['יותר הכנסה מאותם לידים','כל שיחה עם לקוח הופכת להזדמנות אמיתית לעסקה סגורה.']];
 var blocks=why.map(function(w,i){return '<li class="block"><span class="block__num">0'+(i+1)+'</span><div><h3>'+w[0]+'</h3><p>'+w[1]+'</p></div></li>'}).join('');
+var drive=[
+['פותחים את השבוע עם כיוון','מייל קצר ביום ראשון בבוקר שמגדיר לך על מה להתמקד השבוע.'],
+['כלי אחד ליישום מיידי','טיפ מעשי במכירות ובעסק שאפשר לעשות כבר באותו יום.'],
+['השראה מהשטח','סיפורים אמיתיים של בעלי עסקים שמכפילים, כדי שתזכור למה אתה רץ.']];
+var dblocks=drive.map(function(w,i){return '<li class="block"><span class="block__num">0'+(i+1)+'</span><div><h3>'+w[0]+'</h3><p>'+w[1]+'</p></div></li>'}).join('');
 var h=''+
 '<header class="nav-wrap"><nav class="nav"><a class="logo logo--has-img" href="#"><img class="logo__img" src="'+LOGO+'" alt="הכפלה עסקית, איתמר שולם"><span class="logo__text"><span>הכפלה עסקית</span><small>איתמר שולם</small></span></a>'+
 '<div class="nav__actions"><a class="btn btn--gold btn--sm" href="#join"><span>כנסו לקבלת המתנה</span></a></div></nav></header>'+
@@ -25,8 +30,13 @@ var h=''+
 '<h2 class="title"><span>למה הסדנה הזו </span><em>תשנה לך את החיים.</em></h2>'+
 '<p class="head__sub">רוב בעלי העסקים יודעים מה הם מוכרים. מעטים יודעים לסגור. הסדנה הזו היא ההבדל.</p></div>'+
 '<ol class="blocks">'+blocks+'</ol></div></section>'+
+'<section class="day why nl-drive cut-t cut-b"><div class="wrap">'+
+'<div class="head head--light head--center"><span class="eyebrow"><span class="eyebrow__num">02</span><span>ומה עוד מקבלים</span></span>'+
+'<h2 class="title"><span>ניוזלטר אחד ביום ראשון. </span><em>דרייב לכל השבוע.</em></h2>'+
+'<p class="head__sub">כל יום ראשון בבוקר מגיע אליך מייל קצר אחד שמכוון אותך לשבוע. לא עוד מידע, אלא דחיפה לפעולה.</p></div>'+
+'<ol class="blocks">'+dblocks+'</ol></div></section>'+
 '<section class="cta" id="join"><div class="wrap cta__grid"><div>'+
-'<span class="eyebrow"><span class="eyebrow__num">02</span><span>מקבלים את המתנה</span></span>'+
+'<span class="eyebrow"><span class="eyebrow__num">03</span><span>מקבלים את המתנה</span></span>'+
 '<h2 class="cta__title"><span>הסדנה מחכה לך. </span><em>במתנה.</em></h2>'+
 '<p class="cta__sub">ממלאים שם, מייל וטלפון ומאשרים קבלת ניוזלטר. הגישה לסדנת מכירות אקסטרים נשלחת אליך למייל.</p></div>'+
 '<div class="nl-formcard"><h3>סדנת מכירות אקסטרים במתנה</h3><p class="nl-small">כנסו לקבלת המתנה</p><div id="nl-slot"></div></div>'+
