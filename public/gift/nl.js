@@ -19,11 +19,11 @@ var h=''+
 '<main>'+
 '<section class="hero cut-b"><img class="hero__bg" src="'+BG+'" alt=""><div class="hero__shade"></div><div class="hero__deco"><span class="glow glow--1"></span><span class="glow glow--2"></span></div>'+
 '<div class="wrap hero__inner"><div class="hero__text">'+
-'<h1 class="hero__title"><span>סדנת מכירות אקסטרים </span><em>במתנה</em></h1>'+
-'<p class="hero__sub">סדנת המכירות המוקלטת שלי. איך סוגרים עסקאות בביטחון, בלי לחץ, בלי להתחנן ובלי להוריד מחיר.</p>'+
-'<p class="hero__hook"><strong>במתנה, לנרשמים לניוזלטר.</strong></p>'+
+'<h1 class="hero__title"><span>זריקת אנרגיה </span><em>לכל השבוע.</em></h1>'+
+'<p class="hero__sub">הניוזלטר השבועי של הכפלה עסקית. כל יום ראשון בבוקר מייל קצר אחד שמכוון אותך לשבוע: מה המטרה ומה הצעד הבא.</p>'+
+'<p class="hero__hook"><strong>ומי שנרשם מקבל סדנת מכירות אקסטרים במתנה.</strong></p>'+
 '<div class="hero__actions"><a class="btn btn--gold btn--lg" href="#join"><span>כנסו לקבלת המתנה</span></a></div>'+
-'<ul class="hero__ticks"><li>הגישה נשלחת למייל</li><li>מייל אחד בשבוע</li><li>הסרה בלחיצה</li></ul>'+
+'<ul class="hero__ticks"><li>מייל אחד בשבוע</li><li>הסדנה נשלחת למייל</li><li>הסרה בלחיצה</li></ul>'+
 '</div></div></section>'+
 '<section class="day why nl-drive cut-t cut-b"><div class="wrap">'+
 '<div class="head head--light head--center"><span class="eyebrow"><span class="eyebrow__num">01</span><span>למה שווה לך להירשם</span></span>'+
