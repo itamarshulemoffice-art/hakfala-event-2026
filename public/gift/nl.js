@@ -25,17 +25,17 @@ var h=''+
 '<div class="hero__actions"><a class="btn btn--gold btn--lg" href="#join"><span>כנסו לקבלת המתנה</span></a></div>'+
 '<ul class="hero__ticks"><li>הגישה נשלחת למייל</li><li>מייל אחד בשבוע</li><li>הסרה בלחיצה</li></ul>'+
 '</div></div></section>'+
-'<section class="day why cut-t cut-b"><span class="glow glow--3"></span><div class="wrap">'+
-'<div class="head head--light head--center"><span class="eyebrow"><span class="eyebrow__num">01</span><span>מה הסדנה עושה לך</span></span>'+
-'<h2 class="title"><span>למה הסדנה הזו </span><em>תשנה לך את החיים.</em></h2>'+
-'<p class="head__sub">רוב בעלי העסקים יודעים מה הם מוכרים. מעטים יודעים לסגור. הסדנה הזו היא ההבדל.</p></div>'+
-'<ol class="blocks">'+blocks+'</ol></div></section>'+
 '<section class="day why nl-drive cut-t cut-b"><div class="wrap">'+
-'<div class="head head--light head--center"><span class="eyebrow"><span class="eyebrow__num">02</span><span>ומה עוד מקבלים</span></span>'+
+'<div class="head head--light head--center"><span class="eyebrow"><span class="eyebrow__num">01</span><span>למה שווה לך להירשם</span></span>'+
 '<h2 class="title"><span>ניוזלטר אחד ביום ראשון. </span><em>דרייב לכל השבוע.</em></h2>'+
 '<p class="head__sub">כל יום ראשון בבוקר מגיע אליך מייל קצר אחד שמכוון אותך לשבוע. לא עוד מידע, אלא דחיפה לפעולה.</p>'+
 '<p class="head__sub">תחשוב על זה כמו זריקת אנרגיה לשבוע. ביום ראשון בבוקר, לפני שהשבוע בולע אותך, אתה מקבל תזכורת למה התחלת, מה המטרה ומה הצעד הבא. זה הדלק שמחזיק אותך בתנופה עד שישי.</p></div>'+
 '<ol class="blocks">'+dblocks+'</ol></div></section>'+
+'<section class="day why cut-t cut-b"><span class="glow glow--3"></span><div class="wrap">'+
+'<div class="head head--light head--center"><span class="eyebrow"><span class="eyebrow__num">02</span><span>והמתנה שמחכה לך</span></span>'+
+'<h2 class="title"><span>למה הסדנה הזו </span><em>תשנה לך את החיים.</em></h2>'+
+'<p class="head__sub">רוב בעלי העסקים יודעים מה הם מוכרים. מעטים יודעים לסגור. הסדנה הזו היא ההבדל.</p></div>'+
+'<ol class="blocks">'+blocks+'</ol></div></section>'+
 '<section class="cta" id="join"><div class="wrap cta__grid"><div>'+
 '<span class="eyebrow"><span class="eyebrow__num">03</span><span>מקבלים את המתנה</span></span>'+
 '<h2 class="cta__title"><span>הסדנה מחכה לך. </span><em>במתנה</em></h2>'+
