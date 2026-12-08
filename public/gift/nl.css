@@ -28,3 +28,6 @@
 #nl-slot button{width:100%!important;min-height:54px;font-size:17px!important;line-height:1.2!important;padding-inline:12px!important}
 .nl .head__sub,.nl .cta__sub,.nl .hero__sub{font-size:17px;line-height:1.6}
 }
+/* RTL order for numbers (8.12) */
+.nl .block,.nl .eyebrow,.nl .hero__ticks{direction:rtl}
+.nl .block{text-align:right}
