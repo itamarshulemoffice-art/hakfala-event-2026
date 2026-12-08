@@ -47,5 +47,16 @@ function go(){var app=document.getElementById('nl-app');if(!app)return;app.setAt
 var s=document.getElementById('nl-slot');if(f&&s){s.appendChild(f);f.style.display='block'}
 var n=0,t=setInterval(function(){var bs=document.querySelectorAll('#nl-slot button');for(var i=0;i<bs.length;i++){if(/הקורס/.test(bs[i].textContent))bs[i].textContent=bs[i].textContent.replace('הקורס','הסדנה')}if(++n>40)clearInterval(t)},250);
 var st=app.querySelector('.nl-sticky'),hero=app.querySelector('.hero'),join=document.getElementById('join');function sv(){if(!st)return;var vh=window.innerHeight,hb=hero?hero.getBoundingClientRect().bottom:0,jr=join?join.getBoundingClientRect():null;var hide=hb>vh*0.35||(jr&&jr.top<vh*0.85&&jr.bottom>0);st.classList.toggle('is-hidden',!!hide)}window.addEventListener('scroll',sv,{passive:true});window.addEventListener('resize',sv);sv()}
+// CRM (Itamar 8.12): every signup is also saved as a lead in the office CRM, source newsletter-gift (+ channel from /gift/<channel>)
+function crm(){document.addEventListener('submit',function(ev){try{var f=ev.target;if(!f||!f.querySelector||!f.querySelector('[name="fields[2_Fixed]"]'))return;
+var g=function(n){var e=f.querySelector('[name="'+n+'"]');return e?String(e.value||'').trim():''};var nm=g('fields[13_Fixed]'),em=g('fields[1_Fixed]'),ph=g('fields[2_Fixed]').replace(/[^\d]/g,'');
+if(nm.length<2||ph.length<9)return;var cb=f.querySelector('[name="confirm_registration"]');
+var q=new URLSearchParams(location.search),b=new URLSearchParams({name:nm,phone:ph,email:em,note:'נרשם לניוזלטר דרך דף המתנה (סדנת מכירות אקסטרים)'+(cb&&cb.checked?', אישר דיוור ברב מסר':'')});
+['utm_source','utm_medium','utm_campaign','utm_content','utm_term'].forEach(function(k){var v=q.get(k);if(v)b.set(k,v)});
+var ch=(q.get('utm_source')||'').replace(/[^\w-]/g,'').slice(0,30),src='newsletter-gift'+(ch?'-'+ch:'');
+var u='https://hakfala-leads.vercel.app/api/lead?k=hk7Qp2vR9sK4&src='+encodeURIComponent(src);
+if(navigator.sendBeacon){navigator.sendBeacon(u,new Blob([b.toString()],{type:'application/x-www-form-urlencoded'}))}else{fetch(u,{method:'POST',keepalive:true,mode:'no-cors',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:b.toString()})}
+}catch(x){}},true)}
+crm();
 if(document.readyState!='loading')go();else document.addEventListener('DOMContentLoaded',go);
 })();
