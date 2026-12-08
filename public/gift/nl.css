@@ -31,3 +31,4 @@
 /* RTL order for numbers (8.12) */
 .nl .block,.nl .eyebrow,.nl .hero__ticks{direction:rtl}
 .nl .block{text-align:right}
+.nl .hero__ticks{justify-content:flex-end}
