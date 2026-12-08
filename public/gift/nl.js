@@ -59,4 +59,5 @@ if(navigator.sendBeacon){navigator.sendBeacon(u,new Blob([b.toString()],{type:'a
 }catch(x){}},true)}
 crm();
 if(document.readyState!='loading')go();else document.addEventListener('DOMContentLoaded',go);
+setInterval(function(){document.querySelectorAll('.confirmation_text').forEach(function(l){if(l.textContent.indexOf('עסקית. ')>-1)l.textContent=l.textContent.replace('עסקית. ','עסקית, ')})},500);
 })();
