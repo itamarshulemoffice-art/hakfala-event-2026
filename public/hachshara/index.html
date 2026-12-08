@@ -501,7 +501,7 @@ body { margin: 0; background: var(--ink); color: var(--text-inv); font-family: v
   /* ===== הגדרות: זה המקום היחיד שצריך לגעת בו ===== */
   var CONFIG = {
     crmEndpoint: 'https://hakfala-leads.vercel.app/api/lead',
-    crmKey: '',                       // המפתח הסודי של ה-CRM (הפרמטר k). כל עוד הוא ריק, הטופס מעביר את הפרטים לוואטסאפ
+    crmKey: 'hk7Qp2vR9sK4',           // מפתח הטפסים של ה-CRM (הפרמטר k). גלוי ממילא בדפי האתר; איתמר אישר 8.12
     leadSource: 'hachshara-yoatzim',  // תווית המקור שתופיע ב-CRM (הפרמטר src)
     whatsapp: '972533315315',
     thankYouUrl: ''                   // לא חובה: כתובת דף תודה לעבור אליו אחרי שליחה מוצלחת
@@ -566,7 +566,7 @@ body { margin: 0; background: var(--ink); color: var(--text-inv); font-family: v
     if (!CONFIG.crmKey) { fallback(); return; }
 
     btn.disabled = true; btn.textContent = 'שולחים...';
-    var body = new URLSearchParams({ name: name, phone: phone, email: email, note: note }).toString();
+    var body = new URLSearchParams({ name: name, phone: phone, email: email, note: note, consent: '1' }).toString();
     var url = CONFIG.crmEndpoint + '?k=' + encodeURIComponent(CONFIG.crmKey) + '&src=' + encodeURIComponent(CONFIG.leadSource);
     var timer = setTimeout(fallback, 9000), settled = false;
     fetch(url, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8' }, body: body })
